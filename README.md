@@ -37,8 +37,8 @@ This setup is ideal for monitoring containerized applications, emphasizing secur
 ## Setup Instructions
 1. **Clone the Repository**:
    ```
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/didaa16/DevSecOps-Internship.git
+   cd DevSecOps-Internship
    ```
 
 2. **Deploy the Stack**:
@@ -70,9 +70,6 @@ This setup is ideal for monitoring containerized applications, emphasizing secur
 
 ## Contributing
 Feel free to fork this repository and submit pull requests for improvements, such as additional configurations or documentation updates.
-
-## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details (add one if not present).
 
 For questions or issues, open a GitHub issue.
 ```
