@@ -1,0 +1,18 @@
+version: "3"
+networks:
+  loki:
+services:
+  fluent-bit:
+    image: fluent/fluent-bit
+    user: "0"
+    volumes:
+      - /var/log:/var/log
+      - /home/fluent-bit/DevSecOps/fluent-bit:/etc/fluent-bit:ro
+      - /etc/kubernetes/pki/ca.crt:/etc/kubernetes/pki/ca.crt:ro
+      - /var/run/secrets/kubernetes.io/serviceaccount/token:/var/run/secrets/kubernetes.io/serviceaccount/token:ro
+    ports:
+      - "2020:2020"
+    restart: unless-stopped
+    command: -c /etc/fluent-bit/fluent-bit.conf
+    networks:
+      - loki

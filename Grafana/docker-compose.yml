@@ -1,0 +1,14 @@
+version: "3"
+networks:
+  loki:
+services:
+  grafana:
+    image: grafana/grafana:latest
+    volumes:
+      - /home/grafana/DevSecOps/grafana:/var/lib/grafana
+      - /home/grafana/DevSecOps/grafana/grafana.ini:/etc/grafana/grafana.ini
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    networks:
+      - loki
