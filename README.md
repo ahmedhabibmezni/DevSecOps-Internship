@@ -1,6 +1,6 @@
 # DevSecOps Internship Project Configurations
 
-This repository holds the configuration files for a DevSecOps internship project. The setup integrates Fluent Bit for log collection and processing, Loki for log storage and querying, and Grafana for visualization and dashboards. It uses Docker Compose for easy deployment, along with a simple test script to verify the setup.
+This repository holds the configuration files from my two-month engineering internship in the Information Systems Department of ESPRIT (07/2025 to 09/2025). The setup integrates Fluent Bit for log collection and processing, Loki for log storage and querying, and Grafana for visualization and dashboards. It uses Docker Compose for easy deployment, along with a simple test script to verify the setup.
 
 ## Project Overview
 The project demonstrates a basic logging pipeline in a DevSecOps context:
@@ -37,7 +37,7 @@ This setup is ideal for monitoring containerized applications, emphasizing secur
 ## Setup Instructions
 1. **Clone the Repository**:
    ```
-   git clone https://github.com/didaa16/DevSecOps-Internship.git
+   git clone https://github.com/ahmedhabibmezni/DevSecOps-Internship.git
    cd DevSecOps-Internship
    ```
 
